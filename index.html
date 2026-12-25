@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Naivedyam Foods | Industrial Catering in Tiruppur</title>
+    <meta
+      name="description"
+      content="South Indian meals for factories, offices, institutions and weddings. Explore Naivedyam’s Tiruppur kitchen, food truck, Amutha Vilas and Alankar Events & Decor."
+    />
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="preload"
+      href="assets/inter.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <a href="#main" class="skip">Skip to content</a>
+    <header>
+      <a href="#home" aria-label="Naivedyam home"
+        ><img src="assets/logo.svg" alt="Naivedyam Foods"
+      /></a>
+      <nav id="links">
+        <a href="#kitchen">Catering</a><a href="#truck">Food Truck</a
+        ><a href="#vilas">Amutha Vilas</a><a href="#events">Events</a
+        ><a href="#story">Our Story</a>
+      </nav>
+      <button data-q="Industrial catering" class="cta">Request a quote</button
+      ><button
+        id="toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="links"
+      >
+        <svg width="24" height="20" stroke="currentColor" stroke-width="1.7">
+          <path d="M2 6h20M2 14h20" />
+        </svg>
+      </button>
+    </header>
+    <main id="main">
+      <section id="home">
+        <div class="intro">
+          <h1>A taste of home.</h1>
+          <p>South Indian catering, dining and food trucks in Tiruppur.</p>
+          <div class="actions">
+            <a class="cta" href="#kitchen">Explore catering</a
+            ><a class="cta outline" href="#vilas">View menu</a>
+          </div>
+        </div>
+        <div id="studio">
+          <img
+            id="ace"
+            fetchpriority="high"
+            src="assets/ace.webp"
+            width="1942"
+            height="809"
+            alt="Naivedyam’s custom Tata Ace with a red tiled roof and an open serving counter, studio visualisation"
+          />
+        </div>
+        <div class="picker" aria-label="Food truck views" role="group">
+          <button aria-pressed="true">Front</button
+          ><button aria-pressed="false">Side</button
+          ><button aria-pressed="false">In service</button>
+        </div>
+      </section>
+      <section id="kitchen" class="wrap">
+        <div class="eyebrow">Industrial kitchen</div>
+        <h2>Catering for every table.</h2>
+        <div class="services"></div>
+        <div class="journey">
+          <div class="stage">
+            <img
+              loading="lazy"
+              id="process"
+              src="assets/retouched/0J4A2747.webp"
+              alt="Industrial kitchen"
+            />
+            <div id="stepText"></div>
+          </div>
+          <div class="steps"></div>
+        </div>
+      </section>
+      <section id="truck">
+        <div class="counter wrap">
+          <div class="eyebrow">Naivedyam Food Truck</div>
+          <h2>Tradition in motion.</h2>
+          <div class="service">
+            <img
+              loading="lazy"
+              src="assets/service.webp"
+              alt="Service concept showing a dosa cook and an idli order being handed to a customer"
+            />
+            <button aria-label="Dosa station" aria-pressed="true">+</button>
+            <button aria-label="Chutney counter" aria-pressed="false">+</button>
+            <button aria-label="Order pickup" aria-pressed="false">+</button>
+          </div>
+          <div class="station" aria-live="polite">
+            <div>
+              <h3></h3>
+              <p></p>
+            </div>
+            <button class="circle" aria-label="Next station">→</button>
+          </div>
+          <small>Service concept based on our custom Tata Ace Gold</small>
+        </div>
+        <div class="wrap vehicle">
+          <div>
+            <div class="eyebrow">Food truck partnership</div>
+            <h2>Run a Naivedyam truck.</h2>
+            <p>
+              Our team prepares the food in Tiruppur. Our operating partners
+              serve it from a truck inspired by a traditional Tamil home.
+            </p>
+            <button class="cta" data-q="Food truck partnership">
+              Become a partner
+            </button>
+            <p class="note">
+              Refundable deposit of ₹1,99,000. Ask us about operating locations
+              and refund terms.
+            </p>
+          </div>
+          <div>
+            <img
+              loading="lazy"
+              class="side"
+              src="assets/retouched/0J4A2758.webp"
+              srcset="
+                assets/small/0J4A2758.webp      850w,
+                assets/retouched/0J4A2758.webp 1672w
+              "
+              sizes="(max-width:850px) 100vw, 50vw"
+              alt="Side profile of the customised food truck"
+            />
+            <div class="views">
+              <button data-photo="6">Truck photo</button
+              ><button data-photo="9">Rear view</button
+              ><button data-photo="7">Artwork</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="vilas" class="wrap">
+        <div class="eyebrow">Our in-house restaurant</div>
+        <h2>Amutha Vilas.</h2>
+        <div class="menuLayout">
+          <div class="meal">
+            <img
+              loading="lazy"
+              src="assets/retouched/0J4A2731.webp"
+              alt="Amutha Vilas dining hall"
+            />
+            <p>Join us for a Kongu meal at JP Compound, ABT Road, Tiruppur.</p>
+            <a class="link" href="assets/menu.pdf" target="_blank"
+              >View original lunch and dinner menu</a
+            >
+          </div>
+          <div class="menu">
+            <div id="tabs">
+              <button>Lunch</button><button>Dinner</button
+              ><button>Sunday Feast</button>
+            </div>
+            <div id="dishes"></div>
+            <button id="askMenu" class="cta">Enquire about lunch</button>
+          </div>
+        </div>
+      </section>
+      <section id="events" class="wrap">
+        <img
+          loading="lazy"
+          src="assets/wedding-concept.webp"
+          srcset="
+            assets/small/wedding-concept.webp  850w,
+            assets/wedding-concept.webp       1672w
+          "
+          sizes="(max-width:850px) 100vw, 50vw"
+          alt="Wedding stage design concept"
+        />
+        <div>
+          <div class="eyebrow">Alankar Events &amp; Decor</div>
+          <h2>Weddings &amp; events.</h2>
+          <p>
+            Plan your wedding, stage décor or corporate gathering with one team
+            for design, photography and event coordination. Add catering from
+            Naivedyam to complete the day.
+          </p>
+          <button class="cta" data-q="Wedding package">Plan an event</button
+          ><small>Wedding décor concept</small>
+        </div>
+      </section>
+      <section class="wrap" id="story">
+        <div class="eyebrow">Our story</div>
+        <h2>Our Tiruppur roots.</h2>
+        <p>
+          Aravind Ravikumar and Prabu Mohanraj founded Naivedyam Foods to bring
+          the flavours of home to the workplace, the street and the wedding
+          table.
+        </p>
+        <div class="storyline"></div>
+        <details id="gallery">
+          <summary>Explore all 16 photographs</summary>
+          <p class="note">
+            These photographs have been AI-retouched. Open a photo to compare it
+            with the original.
+          </p>
+          <div class="filters">
+            <button data-filter="all" aria-pressed="true">All photos</button
+            ><button data-filter="kitchen">Kitchen</button
+            ><button data-filter="truck">Truck</button
+            ><button data-filter="hospitality">Hospitality</button
+            ><button data-filter="opening">Opening</button>
+          </div>
+          <div id="galleryGrid"></div>
+        </details>
+      </section>
+      <section id="contact" class="wrap">
+        <div>
+          <div class="eyebrow">Naivedyam Foods Inc.</div>
+          <h2>Let’s plan your menu.</h2>
+          <p>JP Compound, ABT Road, Tiruppur, Tamil Nadu</p>
+          <a
+            class="link"
+            href="https://share.google/pR8gG42k45xhnqjMb"
+            target="_blank"
+            rel="noopener"
+            >Find us on Google</a
+          >
+        </div>
+        <div>
+          <button data-q="General food enquiry">
+            Food &amp; catering <span>+91 80121 03566</span></button
+          ><button data-q="Event management">
+            Alankar Events &amp; Decor <span>+91 95665 83414</span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer>© 2026 Naivedyam Foods Inc.<a href="#home">Back to top</a></footer>
+    <dialog id="quote" aria-labelledby="qtitle">
+      <button class="dismiss" aria-label="Close enquiry">×</button>
+      <div class="eyebrow" id="owner"></div>
+      <h3 id="qtitle">Request a quote</h3>
+      <form id="enquiry">
+        <label
+          >Service<select id="interest" name="Service required"></select
+        ></label>
+        <div id="fields"></div>
+        <p id="recipient"></p>
+        <button class="cta">Continue to WhatsApp</button>
+        <div id="manual"></div>
+      </form>
+    </dialog>
+    <dialog id="lightbox">
+      <div class="lightbox-top">
+        <span id="lightTitle"></span
+        ><button id="originalToggle" class="light-switch" aria-pressed="false">
+          Show original</button
+        ><button
+          id="closeLight"
+          class="circle"
+          aria-label="Close full-screen photo"
+        >
+          ×
+        </button>
+      </div>
+      <div class="light-photo">
+        <button
+          class="circle light-prev"
+          id="prevLight"
+          aria-label="Previous photograph"
+        >
+          ‹</button
+        ><img id="lightImage" alt="" /><button
+          class="circle light-next"
+          id="nextLight"
+          aria-label="Next photograph"
+        >
+          ›
+        </button>
+      </div>
+      <p id="lightCount"></p>
+    </dialog>
+    <script src="app.js"></script>
+    <script type="module" src="body.js"></script>
+  </body>
+</html>
